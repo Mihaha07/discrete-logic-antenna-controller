@@ -1,0 +1,2807 @@
+[Main]
+FileType=CIR
+Version=12.00
+Program=Micro-Cap
+Component Version=10.00
+Shape Version=11.00
+Screen=1920,1200
+MCAPVersion=12.2.0.5
+Key ID=Demo
+NLCnt=156
+TXCnt=0
+
+[shapedef]
+Name=164
+Block=0,-16,80,112,0,16
+BlockLine="None",-16,-8
+BlockLine="Inv",-16,8
+BlockLine="Clock",-16,24
+BlockLine="None",-16,40
+BlockLine="Line",-16,56
+BlockLine="Line",-16,72
+BlockLine="None",-16,88
+BlockLine="None",-16,104
+BlockLine="Line",96,-8
+BlockLine="Line",96,8
+BlockLine="Line",96,24
+BlockLine="Line",96,40
+BlockLine="Line",96,56
+BlockLine="Line",96,72
+BlockLine="Line",96,88
+BlockLine="Line",96,104
+FColor=None
+
+[shapedef]
+Name=594
+Block=0,8,80,152,0,18
+BlockLine="Inv",-16,16
+BlockLine="Clock",-16,32
+BlockLine="Inv",-16,48
+BlockLine="Clock",-16,64
+BlockLine="Line",-16,80
+BlockLine="None",-16,96
+BlockLine="None",-16,112
+BlockLine="None",-16,128
+BlockLine="None",-16,144
+BlockLine="Line",96,16
+BlockLine="Line",96,32
+BlockLine="Line",96,48
+BlockLine="Line",96,64
+BlockLine="Line",96,80
+BlockLine="Line",96,96
+BlockLine="Line",96,112
+BlockLine="Line",96,128
+BlockLine="Line",96,144
+FColor=None
+
+[shapedef]
+Name=4017
+Block=0,8,80,184,0,22
+BlockLine="None",-16,16
+BlockLine="Clock",-16,32
+BlockLine="None",-16,48
+BlockLine="None",-16,64
+BlockLine="None",-16,80
+BlockLine="Inv",-16,96
+BlockLine="None",-16,112
+BlockLine="None",-16,128
+BlockLine="None",-16,144
+BlockLine="Line",-16,160
+BlockLine="None",-16,176
+BlockLine="Line",96,16
+BlockLine="Line",96,32
+BlockLine="Line",96,48
+BlockLine="Line",96,64
+BlockLine="Line",96,80
+BlockLine="Line",96,96
+BlockLine="Line",96,112
+BlockLine="Line",96,128
+BlockLine="Line",96,144
+BlockLine="Line",96,160
+BlockLine="Line",96,176
+FColor=None
+
+[shapedef]
+Name=4060
+Block=0,8,56,200,0,24
+BlockLine="None",-16,16
+BlockLine="None",-16,32
+BlockLine="None",-16,48
+BlockLine="None",-16,64
+BlockLine="None",-16,80
+BlockLine="None",-16,96
+BlockLine="None",-16,112
+BlockLine="Line",-16,128
+BlockLine="None",-16,144
+BlockLine="None",-16,160
+BlockLine="None",-16,176
+BlockLine="Clock",-16,192
+BlockLine="Line",72,16
+BlockLine="Line",72,32
+BlockLine="Line",72,48
+BlockLine="Line",72,64
+BlockLine="Line",72,80
+BlockLine="Line",72,96
+BlockLine="Line",72,112
+BlockLine="Line",72,128
+BlockLine="Line",72,144
+BlockLine="Line",72,160
+BlockLine="Inv",72,176
+BlockLine="Line",72,192
+FColor=None
+
+[shapedef]
+Name=And2
+Root="And.root",0,0,0
+
+[shapedef]
+Name=And.root
+Line=0,0,9,0
+Line=0,16,9,16
+Line=9,20,9,-4
+Line=27,20,9,20
+Line=9,-4,27,-4
+Line=40,8,48,8
+Arc=12,-4,40,20 , 28,32,28,-16
+
+[shapedef]
+Name=DFF
+Rectangle=0,-8,64,56
+FColor=None
+Line=-8,0,0,0
+Ellipse=30,-12,34,-8
+FColor=None
+Ellipse=30,56,34,60
+FColor=None
+Ellipse=64,46,68,50
+FColor=None
+Line=68,48,72,48
+Line=0,24,-8,24
+Line=0,16,8,24
+Line=8,24,0,32
+Line=64,0,72,0
+Line=32,60,32,72
+Line=32,-12,32,-24
+
+[shapedef]
+Name=Inv
+Root="Inv.root",0,0,0
+
+[shapedef]
+Name=Inv.root
+Line=8,-16,8,16
+Line=8,-16,40,0
+Line=8,16,40,0
+Line=0,0,8,0
+Ellipse=40,-2,44,2
+FColor=None
+Line=44,0,47,0
+Line=46,0,48,0
+
+[shapedef]
+Name=Or2
+Root="Or.root",0,0,0
+
+[shapedef]
+Name=Or.root
+Line=42,8,48,8
+Line=0,0,10,0
+Line=0,16,10,16
+Line=24,-4,6,-4
+Line=6,20,24,20
+Arc=5,-4,43,34 , 42,8,24,-4
+Arc=0,-4,12,20 , 6,20,6,-4
+Arc=5,-18,43,20 , 24,20,42,8
+
+[shapedef]
+Name=Pulldown
+PolyOpen=11
+PolyLine=0,0
+PolyLine=0,0
+PolyLine=0,6
+PolyLine=4,8
+PolyLine=-4,12
+PolyLine=4,16
+PolyLine=-4,20
+PolyLine=4,24
+PolyLine=-4,28
+PolyLine=0,30
+PolyLine=0,40
+Line=8,0,-8,0
+Line=-4,-8,4,-8
+
+[shapedef]
+Name=Pullup
+PolyOpen=11
+PolyLine=0,0
+PolyLine=0,0
+PolyLine=0,6
+PolyLine=4,8
+PolyLine=-4,12
+PolyLine=4,16
+PolyLine=-4,20
+PolyLine=4,24
+PolyLine=-4,28
+PolyLine=0,30
+PolyLine=0,40
+Line=8,0,-8,0
+Line=-4,-8,4,-8
+Line=0,-12,0,-4
+
+[shapedef]
+Name=STIM1
+Arc=50,-8,62,8 , 56,8,62,0
+Arc=50,-8,62,8 , 62,0,56,-8
+Line=13,8,57,8
+Arc=8,-8,18,8 , 13,-8,8,0
+Ellipse=53,-3,59,3
+Line=64,0,72,0
+Arc=8,-8,18,8 , 8,0,13,8
+Line=13,-8,57,-8
+Line=56,0,64,0
+Line=17,4,22,4
+Line=22,4,22,-5
+Line=22,-5,29,-5
+Line=29,-5,29,4
+Line=29,4,33,4
+Line=33,4,33,-5
+Line=33,-5,36,-5
+Line=36,-5,36,4
+Line=36,4,41,4
+Line=41,4,41,-5
+Line=41,-5,43,-5
+
+[compdef]
+Name=Stim1
+Definition=STIM
+Shape=STIM1
+Mask=5123
+Used=46
+Data2=1
+memo=1-Bit Digital Stimulus
+Label Offset=-10,-6,13,20
+PinCnt=1
+Pin="Out0",9,0,-5,-3
+
+[compdef]
+Name=74HC4017
+Definition=Subckt
+Shape=4017
+Mask=20608
+Used=7
+memo=Decade Counters/Dividers
+Label Offset=33,186,-3,26
+PinCnt=14
+Pin="CLK",d,-2,4,26,7
+Pin="CLKENBAR",d,-2,12,19,7
+Pin="CLR",d,-2,20,19,7
+Pin="Y0",d,12,2,-32,7
+Pin="Y1",d,12,4,-32,7
+Pin="Y2",d,12,6,-32,7
+Pin="Y3",d,12,8,-32,7
+Pin="Y4",d,12,10,-32,7
+Pin="Y5",d,12,12,-32,7
+Pin="Y6",d,12,14,-32,7
+Pin="Y7",d,12,16,-32,7
+Pin="Y8",d,12,18,-32,7
+Pin="Y9",d,12,20,-32,7
+Pin="CO",d,12,22,-33,7
+
+[compdef]
+Name=74HC595
+Definition=Subckt
+Shape=594
+Mask=20608
+Used=7
+memo=8-Bit Shift Registers With 3-State Output Registers
+Label Offset=31,154,-3,28
+PinCnt=14
+Pin="GBAR",d,-2,2,19,7
+Pin="RCK",d,-2,4,26,7
+Pin="SRCLRBAR",d,-2,6,19,7
+Pin="SRCK",d,-2,8,26,7
+Pin="SER",d,-2,10,19,7
+Pin="QA",d,12,2,-32,7
+Pin="QB",d,12,4,-32,7
+Pin="QC",d,12,6,-32,7
+Pin="QD",d,12,8,-32,7
+Pin="QE",d,12,10,-32,7
+Pin="QF",d,12,12,-32,7
+Pin="QG",d,12,14,-32,7
+Pin="QH",d,12,16,-32,7
+Pin="QHS",d,12,18,-39,7
+
+[compdef]
+Name=Pullup
+Definition=PULLUP
+Shape=Pullup
+Mask=5632
+Used=107
+memo=Digital Pullup Resistor
+Label Offset=7,6,-24,4
+PinCnt=1
+Pin="Digital",0,5,5,0
+
+[compdef]
+Name=Pulldown
+Definition=PULLDN
+Shape=Pulldown
+Mask=4096
+Used=102
+memo=Digital Pulldown Resistor
+Label Offset=7,6,-25,5
+PinCnt=1
+Pin="Digital",0,5,5,1
+
+[compdef]
+Name=74HC4060
+Definition=Subckt
+Shape=4060
+Mask=20608
+Used=10
+memo=Asynchronous 14-Stage Binary Counter and Oscillator
+Label Offset=19,204,-3,14
+PinCnt=14
+Pin="CLR",d,-2,16,19,7
+Pin="CKI",d,-2,24,26,7
+Pin="QD",d,9,2,-35,7
+Pin="QE",d,9,4,-35,7
+Pin="QF",d,9,6,-35,7
+Pin="QG",d,9,8,-35,7
+Pin="QH",d,9,10,-35,7
+Pin="QI",d,9,12,-35,7
+Pin="QJ",d,9,14,-35,7
+Pin="QL",d,9,16,-35,7
+Pin="QM",d,9,18,-35,7
+Pin="QN",d,9,20,-35,7
+Pin="CKOBAR",d,9,22,-61,7
+Pin="CKO",d,9,24,-40,7
+
+[compdef]
+Name=74HC74
+Definition=Subckt
+Shape=DFF
+Mask=20608
+Used=25
+memo=Dual D-Type Positive Edge Triggered Flip-Flops With  Preset And Clear
+Label Offset=68,8,12,1
+PinCnt=6
+Pin="1CLK",d,-1,3,18,7
+Pin="1D",d,-1,0,11,7
+Pin="1PREBAR",d,4,-3,6,11
+Pin="1CLRBAR",d,4,9,6,2
+Pin="1Q",d,9,0,-24,7
+Pin="1QBAR",d,9,6,-45,7
+
+[compdef]
+Name=74HC04
+Definition=Subckt
+Shape=Inv
+Mask=4224
+Used=14
+memo=Hex Inverters
+Label Offset=20,10,14,19
+PinCnt=2
+Pin="1Y",d,6,0,-7,-4
+Pin="1A",d,0,0,-7,-4
+
+[compdef]
+Name=74HC08
+Definition=Subckt
+Shape=And2
+Mask=4224
+Used=59
+memo=Quad 2-Input And Gates
+Label Offset=16,21,8,10
+PinCnt=3
+Pin="1Y",d,6,1,-6,-2
+Pin="1A",d,0,0,-4,-1
+Pin="1B",d,0,2,-4,-1
+
+[compdef]
+Name=74HC164
+Definition=Subckt
+Shape=164
+Mask=20608
+Used=18
+memo=8-Bit Parallel-Out Serial Shift Register
+Label Offset=7,30,-67,23
+PinCnt=12
+Pin="CLRBAR",d,-2,1,19,7
+Pin="QA",d,12,-1,-34,7
+Pin="QB",d,12,1,-34,7
+Pin="QC",d,12,3,-34,7
+Pin="QD",d,12,5,-34,7
+Pin="QE",d,12,7,-34,7
+Pin="QF",d,12,9,-34,7
+Pin="QG",d,12,11,-34,7
+Pin="QH",d,12,13,-34,7
+Pin="CLK",d,-2,3,26,7
+Pin="A",d,-2,7,19,7
+Pin="B",d,-2,9,19,7
+
+[compdef]
+Name=74HC32
+Definition=Subckt
+Shape=Or2
+Mask=4224
+Used=23
+memo=Quad 2-Input Or Gates
+Label Offset=10,20,7,7
+PinCnt=3
+Pin="1B",d,0,2,-6,-1
+Pin="1A",d,0,0,-6,-1
+Pin="1Y",d,6,1,-7,-2
+
+[Circuit]
+Window Placement=2,3, -1,-1, -8,-31, 0,26,1411,554
+Default Object=Color=#000080
+Default Object Font=Height=-15,FStyle=0,Color=#000080,Name=Arial
+Default Object Apply Border To Text=No
+Default Object Apply Fill To Text=No
+Default Object GridSnap=No
+NodeVoltageFormat=3
+CurrentFormat=3
+PowerFormat=3
+PathDelayFormat=3
+WarningFormat=3
+GridTextFormulaFormat=3
+Window Placement in Transient Analysis=2,3, -1,-1, -8,-31, 0,26,1411,554
+SpiceType=AMBIGUOUS
+Title_Block_Border=None
+Title_Block=False
+Show Nodes=False
+Show Voltages=False
+Show Current=False
+Show Power=False
+Show Condition=False
+Show Pin Connections=False
+Show Connection Warnings=False
+Show Cross=False
+Show Attribute Text=True
+Show Grid Text=True
+
+[Comp]
+Name=Stim1
+Px=2656,1016
+Rot=4
+
+[Attr]
+ON=11,-25,PART
+V=HC-49U
+Style=8192
+
+[Attr]
+ON=-10,-22,FORMAT
+V=1
+
+[Attr]
+ON=-10,-36,COMMAND
+V=0ns 0
+V=REPEAT 1000000 TIMES
+V=+203.45ns 1
+V=+203.45ns 0
+V=ENDREPEAT
+
+[Attr]
+ON=-10,-50,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=-10,-64,TIMESTEP
+V=0
+
+[Attr]
+ON=-10,-78,IO_LEVEL
+V=0
+
+[Attr]
+ON=-10,-92,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=-10,-106,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=74HC4017
+Style=ShowPinText
+Px=2896,944
+
+[Attr]
+ON=32,185,PART
+V=DD15
+Style=8192
+
+[Attr]
+ON=33,200,NAME
+V=74HC4017
+
+[Attr]
+ON=33,228,PACKAGE
+V=DIP16
+
+[Comp]
+Name=74HC595
+Style=ShowPinText
+Px=3080,784
+
+[Attr]
+ON=20,135,PART
+V=DD16
+Style=8192
+
+[Attr]
+ON=31,168,NAME
+V=74HC595
+
+[Attr]
+ON=31,196,PACKAGE
+V=DIP16
+
+[Comp]
+Name=Pullup
+Px=3024,832
+Rot=3
+
+[Attr]
+ON=33,-14,PART
+V=R7
+Style=8192
+
+[Attr]
+ON=7,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=7,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=7,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=7,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Pulldown
+Px=3024,800
+Rot=3
+
+[Attr]
+ON=32,-15,PART
+V=R6
+Style=8192
+
+[Attr]
+ON=7,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=7,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=7,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=7,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Wire]
+Pxs=3176,800,3576,800
+
+[Wire]
+Pxs=3176,816,3568,816
+
+[Wire]
+Pxs=3176,832,3560,832
+
+[Wire]
+Pxs=3176,848,3552,848
+
+[Wire]
+Pxs=3176,864,3544,864
+
+[Wire]
+Pxs=3176,880,3536,880
+
+[Wire]
+Pxs=3176,896,3528,896
+
+[Wire]
+Pxs=3176,912,3520,912
+
+[Comp]
+Name=74HC4060
+Style=ShowPinText
+Px=2744,824
+
+[Attr]
+ON=19,204,PART
+V=DD12
+Style=8192
+
+[Attr]
+ON=19,218,NAME
+V=74HC4060
+
+[Attr]
+ON=19,246,PACKAGE
+V=DIP16
+
+[Comp]
+Name=74HC74
+Style=ShowPinText
+Px=2584,904
+
+[Attr]
+ON=38,19,PART
+V=DD9
+Style=8192
+
+[Attr]
+ON=68,22,NAME
+V=74HC74
+
+[Attr]
+ON=68,50,PACKAGE
+V=DIP14
+
+[Attr]
+ON=68,64,GATE
+V=A
+
+[Attr]
+ON=68,78,COMPNAME
+V=UX1
+
+[Comp]
+Name=74HC04
+Px=2472,928
+
+[Attr]
+ON=9,-8,PART
+V=DD7
+Style=8192
+
+[Attr]
+ON=20,24,NAME
+V=74HC04
+
+[Attr]
+ON=20,52,PACKAGE
+V=DIP14
+
+[Attr]
+ON=20,66,GATE
+V=A
+
+[Attr]
+ON=20,80,COMPNAME
+V=UX43
+
+[Wire]
+Pxs=2520,928,2576,928
+
+[Comp]
+Name=Pullup
+Px=2536,904
+Rot=7
+
+[Attr]
+ON=30,-16,PART
+V=R3
+Style=8192
+
+[Attr]
+ON=-54,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=-15,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=-71,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=-68,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=74HC08
+Px=2880,840
+
+[Attr]
+ON=9,-19,PART
+V=DD14
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Wire]
+Pxs=2656,824,2656,904
+
+[Wire]
+Pxs=2656,952,2656,1104
+
+[Wire]
+Pxs=2728,1016,2728,1128
+
+[Comp]
+Name=74HC4017
+Style=ShowPinText
+Px=3080,944
+
+[Attr]
+ON=21,168,PART
+V=DD17
+Style=8192
+
+[Attr]
+ON=33,200,NAME
+V=74HC4017
+
+[Attr]
+ON=33,228,PACKAGE
+V=DIP16
+
+[Wire]
+Pxs=3008,976,3008,1104
+
+[Wire]
+Pxs=2992,1104,3000,1104
+
+[Wire]
+Pxs=3176,1008,3224,1008
+
+[Wire]
+Pxs=3064,1136,3184,1136
+
+[Wire]
+Pxs=3064,1104,3064,1136
+
+[Comp]
+Name=Pulldown
+Px=2840,1040
+Rot=3
+
+[Attr]
+ON=29,-13,PART
+V=R5
+Style=8192
+
+[Attr]
+ON=7,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=7,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=7,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=7,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Pulldown
+Px=3024,1040
+Rot=3
+
+[Attr]
+ON=32,-14,PART
+V=R8
+Style=8192
+
+[Attr]
+ON=7,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=7,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=7,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=7,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Wire]
+Pxs=3000,816,3000,1104
+
+[Comp]
+Name=Pullup
+Px=2576,880
+Rot=7
+
+[Attr]
+ON=30,-16,PART
+V=R4
+Style=8192
+
+[Attr]
+ON=-54,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=-15,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=-71,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=-68,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=74HC164
+Style=ShowPinText
+Px=2152,864
+
+[Attr]
+ON=7,30,PART
+V=DD1
+Style=8192
+
+[Attr]
+ON=7,44,NAME
+V=74HC164
+
+[Attr]
+ON=7,72,PACKAGE
+V=DIP14
+
+[Comp]
+Name=74HC08
+Px=2296,904
+
+[Attr]
+ON=11,0,PART
+V=DD4
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Comp]
+Name=74HC08
+Px=2296,816
+
+[Attr]
+ON=11,1,PART
+V=DD2
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Comp]
+Name=74HC08
+Px=2320,864
+
+[Attr]
+ON=13,0,PART
+V=DD3
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Comp]
+Name=74HC32
+Px=2416,896
+
+[Attr]
+ON=12,1,PART
+V=DD6
+Style=8192
+
+[Attr]
+ON=10,34,NAME
+V=74HC32
+
+[Attr]
+ON=10,62,PACKAGE
+V=DIP14
+
+[Attr]
+ON=10,76,GATE
+V=A
+
+[Attr]
+ON=10,90,COMPNAME
+V=UX12
+
+[Comp]
+Name=74HC32
+Px=2368,856
+
+[Attr]
+ON=13,1,PART
+V=DD5
+Style=8192
+
+[Attr]
+ON=10,34,NAME
+V=74HC32
+
+[Attr]
+ON=10,62,PACKAGE
+V=DIP14
+
+[Attr]
+ON=10,76,GATE
+V=A
+
+[Attr]
+ON=10,90,COMPNAME
+V=UX12
+
+[Wire]
+Pxs=2136,920,2136,928
+
+[Comp]
+Name=Pullup
+Px=2096,872
+Rot=7
+
+[Attr]
+ON=30,-16,PART
+V=R1
+Style=8192
+
+[Attr]
+ON=-54,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=-15,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=-71,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=-68,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Wire]
+Pxs=2272,816,2296,816
+
+[Wire]
+Pxs=2272,816,2272,856
+
+[Wire]
+Pxs=2248,856,2272,856
+
+[Wire]
+Pxs=2288,832,2296,832
+
+[Wire]
+Pxs=2288,832,2288,872
+
+[Wire]
+Pxs=2248,872,2288,872
+
+[Wire]
+Pxs=2288,872,2288,904
+
+[Wire]
+Pxs=2288,904,2296,904
+
+[Wire]
+Pxs=2248,888,2272,888
+
+[Wire]
+Pxs=2272,888,2272,920
+
+[Wire]
+Pxs=2272,920,2296,920
+
+[Wire]
+Pxs=2272,856,2320,856
+
+[Wire]
+Pxs=2320,856,2320,864
+
+[Wire]
+Pxs=2272,888,2320,888
+
+[Wire]
+Pxs=2320,880,2320,888
+
+[Wire]
+Pxs=2344,824,2368,824
+
+[Wire]
+Pxs=2368,824,2368,856
+
+[Wire]
+Pxs=2416,864,2416,896
+
+[Wire]
+Pxs=2344,912,2416,912
+
+[Comp]
+Name=Stim1
+Px=2064,928
+Rot=4
+
+[Attr]
+ON=-15,-7,PART
+V=RX
+Style=8192
+
+[Attr]
+ON=-10,-22,FORMAT
+V=1
+
+[Attr]
+ON=-10,-36,COMMAND
+V=0 1
+V=+1m 1
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 1
+V=+104.1667u 0
+V=+104.1667u 1
+
+[Attr]
+ON=-10,-50,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=-10,-64,TIMESTEP
+V=0
+
+[Attr]
+ON=-10,-78,IO_LEVEL
+V=0
+
+[Attr]
+ON=-10,-88,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=-10,-88,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=74HC4060
+Style=ShowPinText
+Px=2384,1112
+Rot=3
+
+[Attr]
+ON=77,-23,PART
+V=DD8
+Style=8192
+
+[Attr]
+ON=19,218,NAME
+V=74HC4060
+
+[Attr]
+ON=19,246,PACKAGE
+V=DIP16
+
+[Wire]
+Pxs=2128,888,2128,1024
+
+[Comp]
+Name=Pulldown
+Px=2512,1168
+Rot=2
+
+[Attr]
+ON=-20,-50,PART
+V=R2
+Style=8192
+
+[Attr]
+ON=7,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=7,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=7,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=7,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Wire]
+Pxs=2880,896,2880,976
+
+[Comp]
+Name=74HC08
+Px=2832,888
+
+[Attr]
+ON=9,-19,PART
+V=DD13
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Wire]
+Pxs=2832,824,2832,840
+
+[Wire]
+Pxs=2816,904,2824,904
+
+[Comp]
+Name=74HC04
+Px=2616,1024
+Rot=3
+
+[Attr]
+ON=-41,-36,PART
+V=DD10
+Style=8192
+
+[Attr]
+ON=20,24,NAME
+V=74HC04
+
+[Attr]
+ON=20,52,PACKAGE
+V=DIP14
+
+[Attr]
+ON=20,66,GATE
+V=A
+
+[Attr]
+ON=20,80,COMPNAME
+V=UX43
+
+[Wire]
+Pxs=2624,1072,2624,1176
+
+[Wire]
+Pxs=2656,952,2728,952
+
+[Wire]
+Pxs=3000,1104,3000,1176
+
+[Comp]
+Name=74HC08
+Px=2608,1072
+Rot=3
+
+[Attr]
+ON=-35,-50,PART
+V=DD11
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Wire]
+Pxs=2608,1072,2608,1192
+
+[Wire]
+Pxs=2824,904,2824,1192
+
+[Wire]
+Pxs=2992,960,3008,960
+
+[Wire]
+Pxs=3008,944,3008,960
+
+[Comp]
+Name=74HC08
+Px=3256,976
+
+[Attr]
+ON=9,-21,PART
+V=DD18
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Comp]
+Name=74HC08
+Px=3288,1000
+
+[Attr]
+ON=39,-11,PART
+V=DD19
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Comp]
+Name=74HC08
+Px=3328,1024
+
+[Attr]
+ON=40,-13,PART
+V=DD20
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Wire]
+Pxs=3240,944,3240,992
+
+[Wire]
+Pxs=3176,976,3256,976
+
+[Wire]
+Pxs=3240,992,3256,992
+
+[Wire]
+Pxs=3240,992,3240,1016
+
+[Wire]
+Pxs=3240,1016,3288,1016
+
+[Wire]
+Pxs=3240,1016,3240,1040
+
+[Wire]
+Pxs=3240,1040,3328,1040
+
+[Wire]
+Pxs=3176,992,3224,992
+
+[Wire]
+Pxs=3224,992,3224,1000
+
+[Wire]
+Pxs=3224,1000,3288,1000
+
+[Wire]
+Pxs=3224,1008,3224,1024
+
+[Wire]
+Pxs=3224,1024,3328,1024
+
+[Wire]
+Pxs=3176,1024,3184,1024
+
+[Wire]
+Pxs=3184,1024,3184,1136
+
+[Wire]
+Pxs=2464,712,2464,904
+
+[Wire]
+Pxs=3008,976,3064,976
+
+[Wire]
+Pxs=3008,944,3240,944
+
+[Wire]
+Pxs=3000,816,3064,816
+
+[Wire]
+Pxs=3000,1104,3008,1104
+
+[Wire]
+Pxs=2944,864,3064,864
+
+[Wire]
+Pxs=2824,856,2824,904
+
+[Wire]
+Pxs=2832,840,2832,888
+
+[Wire]
+Pxs=2928,848,3064,848
+
+[Wire]
+Pxs=2832,840,2880,840
+
+[Wire]
+Pxs=2824,904,2832,904
+
+[Wire]
+Pxs=2824,856,2880,856
+
+[Wire]
+Pxs=2656,824,2832,824
+
+[Wire]
+Pxs=2656,1104,2880,1104
+
+[Wire]
+Pxs=2624,1176,3000,1176
+
+[Wire]
+Pxs=2608,1192,2824,1192
+
+[Wire]
+Pxs=2448,1024,2448,1040
+
+[Wire]
+Pxs=2128,888,2136,888
+
+[Wire]
+Pxs=2128,1024,2448,1024
+
+[Wire]
+Pxs=2136,928,2136,936
+
+[Wire]
+Pxs=2576,1128,2728,1128
+
+[Wire]
+Pxs=2728,1128,2728,1528
+
+[Wire]
+Pxs=3304,984,3376,984
+
+[Wire]
+Pxs=3336,1008,3376,1008
+
+[Wire]
+Pxs=2464,904,2464,928
+
+[Wire]
+Pxs=2464,928,2472,928
+
+[Comp]
+Name=74HC164
+Style=ShowPinText
+Px=2504,648
+
+[Attr]
+ON=7,30,PART
+V=X17
+Style=8192
+
+[Attr]
+ON=7,44,NAME
+V=74HC164
+
+[Attr]
+ON=7,72,PACKAGE
+V=DIP14
+
+[Wire]
+Pxs=2488,704,2488,712
+
+[Wire]
+Pxs=2448,672,2488,672
+
+[Comp]
+Name=74HC08
+Px=2672,768
+
+[Attr]
+ON=15,0,PART
+V=X18
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Comp]
+Name=74HC08
+Px=2672,680
+
+[Attr]
+ON=11,1,PART
+V=X19
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Comp]
+Name=74HC08
+Px=2688,728
+
+[Attr]
+ON=11,1,PART
+V=X20
+Style=8192
+
+[Attr]
+ON=16,35,NAME
+V=74HC08
+
+[Attr]
+ON=16,63,PACKAGE
+V=DIP14
+
+[Attr]
+ON=16,77,GATE
+V=A
+
+[Attr]
+ON=16,91,COMPNAME
+V=UX49
+
+[Comp]
+Name=74HC32
+Px=2824,760
+
+[Attr]
+ON=12,1,PART
+V=X21
+Style=8192
+
+[Attr]
+ON=10,34,NAME
+V=74HC32
+
+[Attr]
+ON=10,62,PACKAGE
+V=DIP14
+
+[Attr]
+ON=10,76,GATE
+V=A
+
+[Attr]
+ON=10,90,COMPNAME
+V=UX12
+
+[Comp]
+Name=74HC32
+Px=2760,720
+
+[Attr]
+ON=13,1,PART
+V=X22
+Style=8192
+
+[Attr]
+ON=10,34,NAME
+V=74HC32
+
+[Attr]
+ON=10,62,PACKAGE
+V=DIP14
+
+[Attr]
+ON=10,76,GATE
+V=A
+
+[Attr]
+ON=10,90,COMPNAME
+V=UX12
+
+[Wire]
+Pxs=2640,680,2672,680
+
+[Wire]
+Pxs=2640,680,2640,720
+
+[Wire]
+Pxs=2656,696,2672,696
+
+[Wire]
+Pxs=2656,696,2656,736
+
+[Wire]
+Pxs=2656,768,2672,768
+
+[Wire]
+Pxs=2640,752,2640,784
+
+[Wire]
+Pxs=2640,784,2672,784
+
+[Wire]
+Pxs=2640,720,2688,720
+
+[Wire]
+Pxs=2688,720,2688,728
+
+[Wire]
+Pxs=2640,752,2688,752
+
+[Wire]
+Pxs=2688,744,2688,752
+
+[Wire]
+Pxs=2720,688,2760,688
+
+[Wire]
+Pxs=2760,688,2760,720
+
+[Wire]
+Pxs=2736,736,2760,736
+
+[Wire]
+Pxs=2808,728,2808,760
+
+[Wire]
+Pxs=2808,760,2824,760
+
+[Wire]
+Pxs=2720,776,2824,776
+
+[Comp]
+Name=Pullup
+Px=2448,656
+Rot=3
+
+[Attr]
+ON=26,-15,PART
+V=U166
+Style=8192
+
+[Attr]
+ON=7,20,I/O MODEL
+V=IO_STD
+
+[Attr]
+ON=7,34,IO_LEVEL
+V=0
+
+[Attr]
+ON=7,48,POWER NODE
+V=$G_DPWR
+
+[Attr]
+ON=7,62,GROUND NODE
+V=$G_DGND
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Wire]
+Pxs=2464,712,2488,712
+
+[Wire]
+Pxs=2488,712,2488,720
+
+[Wire]
+Pxs=2448,672,2448,808
+
+[Wire]
+Pxs=2448,808,2816,808
+
+[Wire]
+Pxs=2816,808,2816,840
+
+[Wire]
+Pxs=2872,768,2944,768
+
+[Wire]
+Pxs=2944,768,2944,864
+
+[Wire]
+Pxs=2600,720,2640,720
+
+[Wire]
+Pxs=2600,736,2656,736
+
+[Wire]
+Pxs=2656,736,2656,768
+
+[Wire]
+Pxs=2600,752,2640,752
+
+[Schematic]
+CurrentSection 0=0
+CurrentSection 1=0
+CurrentSection 2=0
+CurrentSection 3=0
+Splitter.xs=0
+Splitter.ys=0
+TextQuad=4099
+Scale=1.3333333333333333
+GridUser=10
+ShapeGroups="Main","Euro","Polarity","Main1","Main11","Electrolytic","GroundArrow","DeMorgan"
+CalcRMS=False
+CalcAVG=False
+CalcPeak=False
+CalcVoltage=True
+DisplayMeasure=Last
+ShareScales=True
+
+[Tools]
+Pos=Top
+FILESAVEASOLD=No
+BOM=No
+FILEPCB=No
+PROBE=Yes
+SELECT=Yes
+PAN=Yes
+COMP=Yes
+TEXT=Yes
+WIRE=Yes
+WIRED=Yes
+BUS=Yes
+GRAPHIC=Yes
+FLOWCHART=Yes
+LINE=No
+ELLIPSE=No
+RECT=No
+DIAM=No
+ARC=No
+PIE=No
+TRIANGLE=No
+STAR=No
+LEFTBRK=No
+RIGHTBRK=No
+BOTHBRK=No
+META=Yes
+PARALLELOGRAM=No
+FC_PROCESS=No
+FC_ALT_PROCESS=No
+FC_DECISION=No
+FC_DATA=No
+FC_PREDEFPROCESS=No
+FC_INTERNALSTORAGE=No
+FC_DOCUMENT=No
+FC_MULTIDOCUMENT=No
+FC_TERMINATOR=No
+FC_PREPARATION=No
+FC_MANUALINPUT=No
+FC_MANUALOPERATION=No
+FC_CONNECTOR=No
+FC_OFFPAGECONNECTOR=No
+FC_PUNCHCARD=No
+FC_PUNCHEDTAPE=No
+FC_SUMMING_JUNCTION=No
+FC_OR=No
+FC_COLLATE=No
+FC_SORT=No
+FC_EXTRACT=No
+FC_MERGE=No
+FC_STORED_DATA=No
+FC_DELAY=No
+FC_SAS=No
+FC_MAGNETIC_DISK=No
+FC_DAS=No
+FC_DISPLAY=No
+SPREAD_SHEET=Yes
+POLYCLOS=No
+POLYOPEN=No
+FLAG=Yes
+INFO=Yes
+HELP=Yes
+HELP_SPICE=No
+LINK=Yes
+CHECK=Yes
+REGION_ENABLE=Yes
+TITLE_BLOCK=Yes
+DIGTRC=No
+DIGTRC2=No
+BUILD_COMMAND=Yes
+DIGALL=No
+GRIDTEXT=Yes
+COMPTEXT=Yes
+NODE=Yes
+MEASURED=Yes
+NODEV=Yes
+CURRENT=Yes
+POWER=Yes
+CONDITIN=Yes
+PIN=Yes
+CONNWARN=Yes
+CROSS=Yes
+GRID=Yes
+BORDER=Yes
+BORDERONE=Yes
+TITLE=Yes
+RUBBER=Yes
+PROPERTY=Yes
+STEP=Yes
+MIRROR=Yes
+ROTATE=Yes
+FLIPY=Yes
+FLIPX=Yes
+CIR_MAKEMACRO=No
+CLEARCUTWIRE=No
+CLIPBOARDCIRPAGE2BMM=No
+FINDCOMP=Yes
+FIND=Yes
+REPEAT=No
+REPLACE=No
+MODEL=Yes
+CIR2CKT=Yes
+ATTDISP=Yes
+ENABLE=Yes
+DISABLE=Yes
+ENABLE_WITH=Yes
+TOFRONT=Yes
+TOBACK=Yes
+SELNEXT=Yes
+PAGEADD=Yes
+PAGEADDTEXT=No
+ADDSECTION=No
+PAGEDEL=Yes
+ZOOMIN=Yes
+ZOOMOUT=Yes
+AUTOSCALECIR=Yes
+GOTOFLAG=Yes
+UPLEVEL=Yes
+COLOR=Yes
+FONT=Yes
+STYLE=Yes
+DM_LAST=No
+DM_RMS=No
+DM_AVG=No
+DM_PEAK=No
+GRID_NONE=No
+GRID_NORMAL=No
+GRID_BOLD_5=No
+GRID_BOLD_6=No
+GRID_BOLD_USER=No
+GRAPH_PAPER=No
+SPLITCIRTEXTH=No
+SPLITCIRTEXTV=No
+SPACE_SPLITTERS_EVENLY=No
+NORMALCIR=No
+RENAMEDEFINE=No
+RENAMECMP=No
+ATTALIGN=No
+RESETNODEPOS=No
+FIT2STANDARD=No
+NODESNAP=No
+MOVETEXT=No
+TEXTINC=No
+TOGGLETEXT=No
+TOGGLEMODE=No
+TOLERANCE=No
+ALIGNAB=No
+ALIGNLEFT=Yes
+ALIGNCENTER=Yes
+ALIGNRIGHT=Yes
+ALIGNTOP=Yes
+ALIGNMIDDLES=Yes
+ALIGNBOTTOM=Yes
+
+[Section]
+Index=0
+Name="UARTpr"
+Type=Main
+Enable=True
+CurrentPage 0=0
+CurrentPage 1=0
+CurrentPage 2=0
+CurrentPage 3=0
+TabSize 0=425
+TabSize 1=425
+TabSize 2=425
+TabSize 3=425
+
+[Page]
+Index=0
+Section=0
+Print=True
+Enable=True
+Name=Main
+PrinterScale=1
+Scale 0=1
+Scale 1=1
+Scale 2=1
+SB 3=1674,439
+Scale 3=1.3333333333333333
+Px=3281,710
+WinBackGround Color=#FFFFFF
+Select Color=#FF0000
+Anchor Color=#000000
+Select Box Color=#000080
+Grid Text Color=Height=-12,FStyle=0,Color=#0000FF,Name=Verdana
+Grid Text RTF=False
+Grid Text Angle=0
+Grid Text GridSnap=True
+Grid Text PinIt=False
+Grid Text JustifyH=Left
+Grid Text JustifyV=Bottom
+Grid GradientColor2=None
+Grid OutlineThickness=1
+Grid OutlineColor=None
+Component Color=#0000FF
+Attribute Text=Height=-12,FStyle=0,Color=#008000,Name=Verdana
+Wire Color=#008000
+Bus Color=#008000
+Pin Connection=Height=-10,FStyle=0,Color=#FF0000,Name=Arial
+Pin Marker Color=#008000
+Node Number=Height=-11,FStyle=0,Color=#FF00FF,Name=Arial
+Node Voltage Color=Height=-11,FStyle=0,Color=#000000,Name=Arial
+Dynamic AC Voltage Color=#E4E4E4
+Text Banner Text=Height=-15,FStyle=0,Color=#800000,Name=Arial
+Title Block Background=#C0C0C0
+Current=Height=-11,FStyle=0,Color=#0000FF,Name=Arial
+Power/Condition=Height=-11,FStyle=0,Color=#FF0000,Name=Arial
+Digital Path Color=#FF0000
+Title Block Border=#000000
+Disabled	Color=#C0C0C0
+Search Color=#FFFF00
+Grid Color=#000000
+Graph Paper=#E4E4E4
+Digital 0 Color=#000000
+Digital R Color=#FFFF00
+Digital F Color=#FFFF00
+Digital 1 Color=#FF0000
+Digital X Color=#C0C0C0
+Digital Z Color=#808080
+Block Select Color=#51F998
+
+[Page]
+Index=1
+Section=0
+Type=Text
+Print=False
+Enable=True
+Name=Text
+Font=Height=-10,FStyle=0,Color=#000000,Name=Courier New
+Comment Color=#008000
+WinBackGround Color=#FFFFFF
+Disabled	Color=#C0C0C0
+KeyWord Color=#0000FF
+Error	Color=#FF0000
+Search Color=#FFFF00
+
+[Page]
+Index=2
+Section=0
+Type=Text
+Print=False
+Enable=True
+Name=Models
+Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
+Comment Color=#008000
+WinBackGround Color=#FFFFFF
+Disabled	Color=#C0C0C0
+KeyWord Color=#0000FF
+Error	Color=#FF0000
+Search Color=#FFFF00
+
+[Page]
+Index=3
+Section=0
+Type=Info
+Print=False
+Enable=True
+Name=Info
+Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
+Comment Color=#008000
+WinBackGround Color=#FFFFFF
+Disabled	Color=#C0C0C0
+KeyWord Color=#0000FF
+Error	Color=#FF0000
+Search Color=#FFFF00
+
+[Text Area]
+Section=0
+Page=1
+
+[Text Area]
+Section=0
+Page=2
+Text=* Schematic File
+Text=*
+Text=* Syntax:
+Text=* .MODEL <model name> [AKO:<reference model name>] <ModelType>
+Text=* +([<parameter name>=<value>][LOT[/#][/GAUSS|/UNIFORM|/WCASE]=[<tol>[%]] |[-<low>%,<high>%]][DEV[/#][/GAUSS|/UNIFORM|/WCASE]=[<tol>[%]]...)
+Text=* ModelType must be one of OPA,D,NPN,NMOS,NJF,PUL,SIN,TRN,CORE,GASFET,VSWITCH,ISWITCH,CAP,IND,RES,PNP,PMOS,PJF,DOUTPUT,DINPUT,UADC,UDAC,UGATE,UTGATE,UEFF,UGFF,UDLY,UPLD,UROM,URAM,UBGT,UIO,LPNP,NIGBT,I,V
+Text=*
+Text=*Examples:
+Text=* .MODEL 2N2222A NPN(BF=150 IS=1E-14)
+Text=* .model M1 NMOS(KP=2.5E-5 VTO=1.345 CGDO=14.67p CGBO=4.566p)
+Text=* .MODEL DK D(IS=1E-18)
+Text=* .model 2N2222A AKO:2N2222 NPN (BF=55 ISE=10F)
+Text=* .Model BJT1 NPN (RE=12 LOT/1/GAUSS=30% DEV/2/UNIFORM=2%)
+Text=*
+Text=* A .cir file is typically found in the data directory
+Text=*
+
+[InfoPage]
+InfoPage=True
+Warnings=True
+System=True
+Defines=True
+Array=True
+Model=True
+Measure=True
+MacroSubckt=True
+NotUsed=True
+ComponentCounts=True
+VariablizePaths=False
+DontShowPaths=False
+SimulationLog=True
+
+[Transient]
+WinID=1
+Window Placement=2,3, -1,-1, -8,-31, 0,26,1411,554
+Font=Height=-19,FStyle=0,Color=#0000FF,Name=Arial
+WinBackGround Color=#FFFFFF
+Select Color=#FF0000
+Anchor Color=#000000
+Select Box Color=#000080
+Title
+AutoTitle=Yes
+Grid Color=#808080
+Grid Weight=1
+Grid Pattern=Dot6
+Tracker Foreground=Height=-15,FStyle=0,Color=#000000,Name=Arial
+Tracker Background=#FFFF00
+Baseline color=#0000FF
+BaseLine Weight=1
+CurveFit color=#FF0000
+CurveFit Weight=2
+CurveFit Pattern=Dash
+Static Grids=False
+PlusMark=False
+MinorLog25=Off
+LabelMinor=Off
+DataPoints=False
+Token=False
+Ruler=False
+XAxisGrids=True
+YAxisGrids=True
+MinorLogGrids=True
+BaseLine=False
+AlignZ=True
+Align Cursors=True
+TagFormatX=3
+TagFormatY=3
+FormulaFormat=2
+EndMode=SCALE
+Graph Background=#FFFFFF
+Tracker Intercept=False
+Tracker Mouse=True
+Tracker Cursor=True
+Tracker Cursor BranchInfo=False
+Horizontal Cursor=False
+Same Y Scales=Yes
+Enable X Scaling=True
+Enable Y Scaling=True
+Keep X Scales The Same=True
+Number of Grids X=5
+Number of Grids Y=5
+Cursor Select Color Primary=#C0C0C0
+Cursor Select Color Secondary=#FF0000
+Data Point Labels Color Fore=Height=-15,FStyle=0,Color=#000000,Name=Arial
+Data Point Labels Color Back=#FFFF00
+OperPoint=True
+OperPointOnly=False
+AutoScaleRanges=True
+FixedTimeStep=False
+DoPSS=False
+PSS_Periods="1"
+PSS_Iterations="5"
+PSS_Error="1u"
+PSS_ShowPlots=True
+FFT_NPts="8192"
+FFT_IncludeDCHarmonic=False
+FFT_AutoScale_Harmonics="10"
+PrinterAutoTile=No
+PrinterBlackBorder=No
+MonMaxShow=13
+MonPageWidth=66
+MonPlotWidth=21
+MonExprXWidth=142
+MonExprYWidth=367
+MonRangeXWidth=90
+MonRangeYWidth=90
+AnimateWait=None
+AnimateWaitTime=500
+AnimatePressAfter=0
+Save_For_Future=No
+Reduce_Display=1
+Reduce_Save=1
+Reduce_ThrowDataOut=0
+Num Out Header Left
+Num Out Header Center="$MC\n$user\n$company\n$Analysis of $name\n$date $time"
+Num Out Header Right
+Num Out Delimiter=32
+Num Out Write=True
+Num Out Write Main Header=True
+Num Out Write Limits=True
+Num Out Write Branch Header=True
+Num Out Write Models=False
+Num Out Write Zero Models=True
+Num Out Write Undefined Models=True
+Num Out Write Operating Point=True
+Num Out Write Measurement Values=True
+Num Out Write Tolerance Detail=True
+Num Out Write Values=True
+Num Out Write Waveform Header=True
+Num Out Allow Dup Y Expr=False
+Num Out Low="TSTART"
+Num Out High="TMAX"
+Num Out Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
+Num Out Format=3
+Num Out HideNonSelected=False
+Num Out UseActualDataPoints=False
+AutoSaveWave=False
+Wave Format=16E
+State Variables Format=5E
+Print Individual Pages=False
+
+[Tools]
+Pos=Top
+SELECT=Yes
+PAN=Yes
+GRAPHIC=Yes
+LINE=No
+ELLIPSE=No
+RECT=No
+DIAM=No
+ARC=No
+PIE=No
+TRIANGLE=No
+STAR=No
+LEFTBRK=No
+RIGHTBRK=No
+BOTHBRK=No
+META=Yes
+PARALLELOGRAM=No
+POLYCLOS=No
+POLYOPEN=No
+SCALE=Yes
+CURSOR=Yes
+MEASUREH=Yes
+MEASUREV=Yes
+TAG=Yes
+PTAG=Yes
+TEXT=Yes
+PROPERTY=Yes
+START=Yes
+STOP=Yes
+PAUSE=Yes
+RESUME=No
+DATAPTS=Yes
+TOKENS=Yes
+RULER=Yes
+PLUS=Yes
+XAXIS=Yes
+YAXIS=Yes
+MINORLOG=Yes
+LOG25=Yes
+BASELINE=Yes
+HORIZCUR=Yes
+GOTOX=Yes
+GOTOY=Yes
+GOTOPERF=Yes
+GOTOBRNC=Yes
+CLEAR_ACCUMULATED=Yes
+PDELETE_ALL_PLOTS=Yes
+NEXT=Yes
+NEXTIN=Yes
+PEAK=Yes
+VALLEY=Yes
+HIGH=Yes
+LOW=Yes
+INFLECTN=Yes
+GHIGH=Yes
+GLOW=Yes
+BOTTOM=Yes
+TOP=Yes
+WAVEFORMBUFFER=Yes
+AOUTPUT=Yes
+PKEY=Yes
+ENXSCALE=Yes
+ENYSCALE=Yes
+ZOOMIN=Yes
+ZOOMOUT=Yes
+AUTOSCALE=Yes
+RESTORESCALE=No
+COLOR=Yes
+FONT=Yes
+STYLE=Yes
+SELNEXT=Yes
+NORMALIZE=No
+NORMALIZE_MIN=No
+NORMALIZE_MAX=No
+ADD_TAG_LEFT=No
+ADD_TAG_RIGHT=No
+ADD_HORZ_TAG=No
+ADD_VERT_TAG=No
+ALIGN_CURSORS=No
+ALIGN_CURSORSZ=No
+CURSORTOCLIPBOARD=No
+TRACKER_CURSOR=No
+TRACKER_CURSOR_BRANCHINFO=No
+TRACKER_INTERCEPT=No
+TRACKER_MOUSE=No
+TOFRONT=Yes
+TOBACK=Yes
+SPLITCIRTEXTH=No
+SPLITCIRTEXTV=No
+SPACE_SPLITTERS_EVENLY=No
+NORMALCIR=No
+LABEL_WAVEFORM=No
+LABEL_DATA_POINTS=No
+WFB_ADD_TO_LIMITS=No
+ENVELOPE=No
+SAMEYSCALES=No
+KEEPXSCALESTHESAME=No
+CURVEFIT=No
+ADD_MARKER=No
+SHOWWATCH=No
+BP=No
+TOGGLEMODE=No
+REMOVEALLTEXT=No
+AUTOSCALEX=No
+LABELALLMINOR=No
+ALIGNLEFT=Yes
+ALIGNCENTER=Yes
+ALIGNRIGHT=Yes
+ALIGNTOP=Yes
+ALIGNMIDDLES=Yes
+ALIGNBOTTOM=Yes
+
+[APage]
+Analysis=Transient
+Name="MAIN"
+
+[APage]
+Analysis=Transient
+Name="2"
+
+[Monte Carlo Options]
+Analysis=Transient
+Status=Off
+Zero Tolerance=False
+Eliminate Outliers=False
+Distribution=Normal
+Number of Runs=10
+Seed=0
+
+[Limits]
+Analysis=Transient
+TMax=6m
+TStart=0
+TStep=10n
+NPts=51
+Temp=27
+RetraceRuns=1
+StateVar=Zero
+RunOption=Normal
+Temperature Type=Linear
+Accumulate Plots=False
+IgnoreExprErrors=False
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=2
+XExp=T
+YExp=d(68)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF0000
+Text Color=#FF0000
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=3
+XExp=T
+YExp=d(DD16.QA)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF00FF
+Text Color=#FF00FF
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=5
+XExp=T
+YExp=d(DD16.QB)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF00FF
+Text Color=#FF00FF
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=7
+XExp=T
+YExp=d(DD16.QC)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#000000
+Text Color=#000000
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=8
+XExp=T
+YExp=d(DD16.QD)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#0000FF
+Text Color=#0000FF
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=9
+XExp=T
+YExp=d(DD16.QE)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF0000
+Text Color=#FF0000
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=10
+XExp=T
+YExp=d(DD16.QF)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#008000
+Text Color=#008000
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=14
+XExp=T
+YExp=d(DD16.QG)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF00FF
+Text Color=#FF00FF
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=11
+XExp=T
+YExp=d(DD16.QH)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF00FF
+Text Color=#FF00FF
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+Page=2
+AliasID=12
+XExp=T
+YExp=d(DD16.SRCK)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF0000
+Text Color=#FF0000
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=17
+XExp=T
+YExp=d(87)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF0000
+Text Color=#FF0000
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=18
+XExp=T
+YExp=d(88)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#008000
+Text Color=#008000
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
+AliasID=19
+XExp=T
+YExp=d(89)
+XRng=0.006
+YRng=Auto
+Options=LINEARX,LINEARY
+Range Grid X=0.0012
+Enable=Enable
+Line Color=#FF00FF
+Text Color=#FF00FF
+Rainbow=False
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[Limits]
+Analysis=DynamicAC
+FirstValueDisplay=Mag
+SecondValueDisplay=PhaseDeg
+PlaceText=True
+
+[Limits]
+Analysis=DynamicDC
+PlaceText=True
+
+[Pane]
+Analysis=Transient
+CurrentPage 0="MAIN"
+
+[Pane]
+Analysis=AC
+
+[Pane]
+Analysis=DC
+
+[Pane]
+Analysis=HmDistortion
+
+[Pane]
+Analysis=ImDistortion
+
+[Pane]
+Analysis=Stability
+
+[Watch]
+Analysis=Transient
+Format=3
+ExprPercentWidth=80
+
+[WCTolerance]
+Var Width=100
+Nominal Width=72
+Tol Width=152
+Tol Name=Drift
+Col Width Neq=50
+Col Width Pos=50
+Col Width Rnd=50
+
+[WCFiles]
+UseFile=<Library>Standard.tlib
+AVAILABLE_FILE=<Library>Standard.tlib
+
+[OPMethods]
+Analysis=Transient
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=AC
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=DC
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=HmDistortion
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=ImDistortion
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=Stability
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=DynamicAC
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
+
+[OPMethods]
+Analysis=DynamicDC
+Standard Newton-Raphson=0,0
+Source Stepping=0,0
+Diagonal Gmin Stepping=0,0
+Junction Gmin Stepping=0,0
+Pseudo Transient=0,0
